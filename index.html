@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Heidesheim</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Landing page -->
+    <main id="landing" class="view active">
+      <div class="landing-content">
+        <header class="landing-header">
+          <h1 class="landing-title">Heidesheim</h1>
+          <p class="landing-subtitle">Kalkulationsbeispiele</p>
+        </header>
+        <div class="landing-actions">
+          <button type="button" class="btn btn-primary" data-go="start">Start</button>
+          <div class="landing-grid">
+            <button type="button" class="btn btn-grid btn-grid-1" data-go="geothermie"><span class="btn-grid-num">1</span><br>Geothermie</button>
+            <button type="button" class="btn btn-grid btn-grid-2" data-go="pv-stromspeicher"><span class="btn-grid-num">2</span><br>PV +<br>Stromspeicher</button>
+            <button type="button" class="btn btn-grid btn-grid-3" data-go="pyrolyse-standort"><span class="btn-grid-num">3</span><br>Pyrolyse –<br>anderer Standort</button>
+            <button type="button" class="btn btn-grid btn-grid-4" data-go="wbi"><span class="btn-grid-num">4</span><br>WBI-<br>Kalkulation</button>
+          </div>
+          <button type="button" class="btn btn-secondary" data-go="ende">Fazit</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Sub page: Start -->
+    <main id="view-start" class="view">
+      <div class="sub-content">
+        <h1>Start</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+    </main>
+
+    <!-- Sub page: Fazit -->
+    <main id="view-ende" class="view">
+      <div class="sub-content">
+        <h1>Fazit</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+    </main>
+
+    <!-- Sub page: Geothermie -->
+    <main id="view-geothermie" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">Geothermie</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-details" data-go="geothermie-details">Details</button>
+        <p class="sub-footer-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+      </div>
+    </main>
+
+    <!-- Sub page: PV + Stromspeicher -->
+    <main id="view-pv-stromspeicher" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">PV + Stromspeicher</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-details" data-go="pv-stromspeicher-details">Details</button>
+        <p class="sub-footer-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+      </div>
+    </main>
+
+    <!-- Sub page: Pyrolyse - anderer Standort -->
+    <main id="view-pyrolyse-standort" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">Pyrolyse – anderer Standort</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-details" data-go="pyrolyse-standort-details">Details</button>
+        <p class="sub-footer-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+      </div>
+    </main>
+
+    <!-- Sub page: WBI-Kalkulation -->
+    <main id="view-wbi" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">WBI-Kalkulation</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-details" data-go="wbi-details">Details</button>
+        <p class="sub-footer-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <button type="button" class="btn btn-back" data-back>zurück zur Hauptseite</button>
+      </div>
+    </main>
+
+    <!-- 2nd level: Details sub pages -->
+    <main id="view-geothermie-details" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Details zum Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">Geothermie</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-back" data-back-to="geothermie">zurück</button>
+      </div>
+    </main>
+
+    <main id="view-pv-stromspeicher-details" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Details zum Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">PV + Stromspeicher</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-back" data-back-to="pv-stromspeicher">zurück</button>
+      </div>
+    </main>
+
+    <main id="view-pyrolyse-standort-details" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Details zum Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">Pyrolyse – anderer Standort</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-back" data-back-to="pyrolyse-standort">zurück</button>
+      </div>
+    </main>
+
+    <main id="view-wbi-details" class="view">
+      <div class="sub-content sub-content-calc">
+        <p class="sub-content-label">Details zum Kalkulationsbeispiel</p>
+        <h1 class="sub-content-title">WBI-Kalkulation</h1>
+        <p class="sub-content-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="sub-footer">
+        <button type="button" class="btn btn-back" data-back-to="wbi">zurück</button>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="firebase-init.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
